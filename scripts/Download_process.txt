@@ -1,0 +1,6 @@
+Obtaining R1 file
+The number of lines in subset-SRR11518889_1.fastq.gz is: 
+   40000
+Obtaining R2 file
+The number of lines in subset-SRR11518889_2.fastq.gz is: 
+   40000
